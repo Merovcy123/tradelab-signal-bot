@@ -393,7 +393,7 @@
    "abstand": 78.38228571428573,
    "start": 1796193900,
    "ende": 1796241600,
-   "status": "wartet"
+   "status": "gekauft"
   },
   "ADA Short|1796169600": {
    "s": "ADA Short",
@@ -571,17 +571,33 @@
    "r": -0.03583962870843486,
    "gewinn": -0.12178772856754684,
    "ts_zu": 1796149500
+  },
+  {
+   "nr": 8,
+   "s": "ETH Short",
+   "sym": "ETHUSDT",
+   "seite": -1,
+   "ts": 1796198400,
+   "ab": 1796198700,
+   "einstieg": 1692.9133571428572,
+   "stop": 1771.2956428571429,
+   "ziel": 1536.1487857142856,
+   "abstand": 78.38228571428573,
+   "risiko": 3.3944766768669616,
+   "risiko_sim": 3.3944766768669616,
+   "menge": 0.04330668142595763,
+   "status": "offen"
   }
  ],
  "letzte_5m": {
-  "ADAUSDT": 1796198100,
-  "BTCUSDT": 1796198100,
-  "ETHUSDT": 1796198100,
-  "SOLUSDT": 1796198100
+  "ADAUSDT": 1796198700,
+  "BTCUSDT": 1796198700,
+  "ETHUSDT": 1796198700,
+  "SOLUSDT": 1796198700
  },
- "nr": 7,
+ "nr": 8,
  "gemeldet_tag": 1796169600,
- "letzter_lauf": 1796198485,
+ "letzter_lauf": 1796199046,
  "fehler_in_folge": 0,
  "bericht_woche": "2026-W48"
 }
