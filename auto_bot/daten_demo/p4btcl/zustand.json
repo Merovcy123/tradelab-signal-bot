@@ -145,11 +145,11 @@
   }
  },
  "trades": {},
- "letzte_5m": 1796238300,
- "hoch": 100001.07,
+ "letzte_5m": 1796238900,
+ "hoch": 100001.19,
  "halt": false,
  "broker": {},
- "konto": 100000.66,
- "letzter_lauf": 1796238663,
+ "konto": 100001.19,
+ "letzter_lauf": 1796239251,
  "bericht_woche": "2026-W48"
 }
