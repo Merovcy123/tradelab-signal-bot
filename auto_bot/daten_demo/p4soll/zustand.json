@@ -166,8 +166,8 @@
    "algo_id": "7100fa9d-8b61-4e9d-807b-27e0625c33b9"
   }
  },
- "letzte_5m": 1796222700,
- "hoch": 100000.61,
+ "letzte_5m": 1796223300,
+ "hoch": 100001.04,
  "halt": false,
  "broker": {
   "ziele": {
@@ -175,11 +175,11 @@
     "ziel": 77.800714286,
     "menge": 1.035152474,
     "seit": 1796221255,
-    "geprueft": 1796223055
+    "geprueft": 1796223685
    }
   }
  },
- "konto": 100000.46,
- "letzter_lauf": 1796223053,
+ "konto": 100001.04,
+ "letzter_lauf": 1796223683,
  "bericht_woche": "2026-W48"
 }
