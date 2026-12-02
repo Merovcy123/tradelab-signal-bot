@@ -141,17 +141,17 @@
    "nachricht": 1796191200,
    "ende": 1796241600,
    "status": "wartet",
-   "gemeldet": false,
+   "gemeldet": true,
    "limit": 71.25214285714286,
    "abstand": 3.274285714285717
   }
  },
  "trades": {},
- "letzte_5m": 1796190300,
+ "letzte_5m": 1796190900,
  "hoch": 100000.0,
  "halt": false,
  "broker": {},
  "konto": 100000.0,
- "letzter_lauf": 1796190650,
+ "letzter_lauf": 1796191278,
  "bericht_woche": "2026-W48"
 }
