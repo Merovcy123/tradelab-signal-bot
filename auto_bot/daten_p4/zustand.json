@@ -3,76 +3,6 @@
  "hoch": 113.2710102907996,
  "halt": false,
  "plaene": {
-  "BTC Long|1795737600": {
-   "s": "BTC Long",
-   "sym": "BTCUSDT",
-   "seite": 1,
-   "tag": 1795737600,
-   "trend": false,
-   "sma": 74781.4124,
-   "schluss": 60577.18,
-   "limit": 59550.007,
-   "abstand": 2739.128,
-   "start": 1795761900,
-   "ende": 1795809600,
-   "status": "kein_trade"
-  },
-  "ETH Long|1795737600": {
-   "s": "ETH Long",
-   "sym": "ETHUSDT",
-   "seite": 1,
-   "tag": 1795737600,
-   "trend": false,
-   "sma": 2169.8892,
-   "schluss": 1689.85,
-   "limit": 1655.0600714285713,
-   "abstand": 92.77314285714286,
-   "start": 1795761900,
-   "ende": 1795809600,
-   "status": "kein_trade"
-  },
-  "ETH Short|1795737600": {
-   "s": "ETH Short",
-   "sym": "ETHUSDT",
-   "seite": -1,
-   "tag": 1795737600,
-   "trend": true,
-   "sma": 1857.6525000000001,
-   "schluss": 1689.85,
-   "limit": 1724.6399285714285,
-   "abstand": 92.77314285714286,
-   "start": 1795761900,
-   "ende": 1795809600,
-   "status": "verpasst"
-  },
-  "ADA Short|1795737600": {
-   "s": "ADA Short",
-   "sym": "ADAUSDT",
-   "seite": -1,
-   "tag": 1795737600,
-   "trend": true,
-   "sma": 0.15805,
-   "schluss": 0.1486,
-   "limit": 0.15185071428571428,
-   "abstand": 0.00866857142857143,
-   "start": 1795761900,
-   "ende": 1795809600,
-   "status": "verpasst"
-  },
-  "SOL Long|1795737600": {
-   "s": "SOL Long",
-   "sym": "SOLUSDT",
-   "seite": 1,
-   "tag": 1795737600,
-   "trend": false,
-   "sma": 75.96900000000001,
-   "schluss": 71.03,
-   "limit": 69.50471428571429,
-   "abstand": 4.067428571428574,
-   "start": 1795761900,
-   "ende": 1795809600,
-   "status": "kein_trade"
-  },
   "BTC Long|1795824000": {
    "s": "BTC Long",
    "sym": "BTCUSDT",
@@ -422,6 +352,76 @@
    "start": 1796193900,
    "ende": 1796241600,
    "status": "verfallen"
+  },
+  "BTC Long|1796256000": {
+   "s": "BTC Long",
+   "sym": "BTCUSDT",
+   "seite": 1,
+   "tag": 1796256000,
+   "trend": false,
+   "sma": 72009.0702,
+   "schluss": 58934.83,
+   "limit": 58026.050285714286,
+   "abstand": 2423.412571428572,
+   "start": 1796280300,
+   "ende": 1796328000,
+   "status": "kein_trade"
+  },
+  "ETH Long|1796256000": {
+   "s": "ETH Long",
+   "sym": "ETHUSDT",
+   "seite": 1,
+   "tag": 1796256000,
+   "trend": false,
+   "sma": 2069.7128,
+   "schluss": 1647.16,
+   "limit": 1618.4662857142857,
+   "abstand": 76.51657142857142,
+   "start": 1796280300,
+   "ende": 1796328000,
+   "status": "kein_trade"
+  },
+  "ETH Short|1796256000": {
+   "s": "ETH Short",
+   "sym": "ETHUSDT",
+   "seite": -1,
+   "tag": 1796256000,
+   "trend": true,
+   "sma": 1723.1529999999998,
+   "schluss": 1647.16,
+   "limit": 1675.8537142857144,
+   "abstand": 76.51657142857142,
+   "start": 1796280300,
+   "ende": 1796328000,
+   "status": "wartet"
+  },
+  "ADA Short|1796256000": {
+   "s": "ADA Short",
+   "sym": "ADAUSDT",
+   "seite": -1,
+   "tag": 1796256000,
+   "trend": true,
+   "sma": 0.14909,
+   "schluss": 0.1438,
+   "limit": 0.1464357142857143,
+   "abstand": 0.00702857142857143,
+   "start": 1796280300,
+   "ende": 1796328000,
+   "status": "wartet"
+  },
+  "SOL Long|1796256000": {
+   "s": "SOL Long",
+   "sym": "SOLUSDT",
+   "seite": 1,
+   "tag": 1796256000,
+   "trend": false,
+   "sma": 71.8565,
+   "schluss": 70.55,
+   "limit": 69.33364285714286,
+   "abstand": 3.270285714285717,
+   "start": 1796280300,
+   "ende": 1796328000,
+   "status": "kein_trade"
   }
  },
  "trades": [
@@ -590,14 +590,14 @@
   }
  ],
  "letzte_5m": {
-  "ADAUSDT": 1796255100,
-  "BTCUSDT": 1796255100,
-  "ETHUSDT": 1796255100,
-  "SOLUSDT": 1796255100
+  "ADAUSDT": 1796255700,
+  "BTCUSDT": 1796255700,
+  "ETHUSDT": 1796255700,
+  "SOLUSDT": 1796255700
  },
  "nr": 8,
  "gemeldet_tag": 1796169600,
- "letzter_lauf": 1796255439,
+ "letzter_lauf": 1796256079,
  "fehler_in_folge": 0,
  "bericht_woche": "2026-W48"
 }
