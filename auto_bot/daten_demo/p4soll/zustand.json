@@ -171,7 +171,7 @@
    "ts_zu": 1796277052
   }
  },
- "letzte_5m": 1796304900,
+ "letzte_5m": 1796305500,
  "hoch": 100001.43,
  "halt": false,
  "broker": {
@@ -185,6 +185,6 @@
   }
  },
  "konto": 99996.26,
- "letzter_lauf": 1796305261,
+ "letzter_lauf": 1796305856,
  "bericht_woche": "2026-W48"
 }
