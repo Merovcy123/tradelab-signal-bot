@@ -152,7 +152,7 @@
  },
  "trades": {
   "1796169600": {
-   "status": "offen",
+   "status": "zu",
    "ts": 1796220903,
    "einstieg": 71.252142857,
    "menge": 1.036500194,
@@ -163,10 +163,15 @@
    "gebuehr_kauf_usdt": 0.014773526691200094,
    "kauf_id": "806b2e22-0692-4b0d-b8f0-a434e7b13885",
    "algo_cl": "p4soll20261202oco",
-   "algo_id": "7100fa9d-8b61-4e9d-807b-27e0625c33b9"
+   "algo_id": "7100fa9d-8b61-4e9d-807b-27e0625c33b9",
+   "grund": "Stop",
+   "ausstieg": 67.925,
+   "gewinn": -3.4940300523644012,
+   "r": -1.0295339560133925,
+   "ts_zu": 1796277052
   }
  },
- "letzte_5m": 1796276100,
+ "letzte_5m": 1796276700,
  "hoch": 100001.43,
  "halt": false,
  "broker": {
@@ -179,7 +184,7 @@
    }
   }
  },
- "konto": 99997.48,
- "letzter_lauf": 1796276450,
+ "konto": 99996.26,
+ "letzter_lauf": 1796277050,
  "bericht_woche": "2026-W48"
 }
