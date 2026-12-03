@@ -1,6 +1,6 @@
 {
- "konto": 113.14922256223205,
- "hoch": 113.2710102907996,
+ "konto": 119.8721929024704,
+ "hoch": 119.8721929024704,
  "halt": false,
  "plaene": {
   "BTC Long|1795824000": {
@@ -586,18 +586,23 @@
    "risiko": 3.3944766768669616,
    "risiko_sim": 3.3944766768669616,
    "menge": 0.04330668142595763,
-   "status": "offen"
+   "status": "zu",
+   "ausstieg": 1536.1487857142856,
+   "grund": "Ziel",
+   "r": 1.9805616535988466,
+   "gewinn": 6.722970340238347,
+   "ts_zu": 1796290800
   }
  ],
  "letzte_5m": {
-  "ADAUSDT": 1796289900,
-  "BTCUSDT": 1796289900,
-  "ETHUSDT": 1796289900,
-  "SOLUSDT": 1796289900
+  "ADAUSDT": 1796290500,
+  "BTCUSDT": 1796290500,
+  "ETHUSDT": 1796290500,
+  "SOLUSDT": 1796290500
  },
  "nr": 8,
  "gemeldet_tag": 1796256000,
- "letzter_lauf": 1796290266,
+ "letzter_lauf": 1796290846,
  "fehler_in_folge": 0,
  "bericht_woche": "2026-W48"
 }
