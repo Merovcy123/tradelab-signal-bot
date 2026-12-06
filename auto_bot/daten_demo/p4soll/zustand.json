@@ -147,7 +147,7 @@
    "nachricht": 1796536800,
    "ende": 1796587200,
    "status": "kein_trade",
-   "gemeldet": false
+   "gemeldet": true
   }
  },
  "trades": {
@@ -171,7 +171,7 @@
    "ts_zu": 1796277052
   }
  },
- "letzte_5m": 1796535900,
+ "letzte_5m": 1796536500,
  "hoch": 100001.43,
  "halt": false,
  "broker": {
@@ -185,6 +185,6 @@
   }
  },
  "konto": 99996.26,
- "letzter_lauf": 1796536247,
+ "letzter_lauf": 1796536878,
  "bericht_woche": "2026-W48"
 }
