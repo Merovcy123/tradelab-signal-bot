@@ -141,7 +141,7 @@
    "nachricht": 1797141600,
    "ende": 1797192000,
    "status": "kein_trade",
-   "gemeldet": false
+   "gemeldet": true
   }
  },
  "trades": {
@@ -165,7 +165,7 @@
    "ts_zu": 1796277052
   }
  },
- "letzte_5m": 1797140700,
+ "letzte_5m": 1797141300,
  "hoch": 100001.43,
  "halt": false,
  "broker": {
@@ -179,6 +179,6 @@
   }
  },
  "konto": 99996.26,
- "letzter_lauf": 1797141045,
+ "letzter_lauf": 1797141674,
  "bericht_woche": "2026-W49"
 }
