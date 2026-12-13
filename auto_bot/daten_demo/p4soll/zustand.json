@@ -1,24 +1,5 @@
 {
  "plaene": {
-  "1796169600": {
-   "tag": 1796169600,
-   "eroeffnung": 72.48,
-   "gestern_schluss": 72.49,
-   "sma": 72.41499999999999,
-   "atr": 4.092857142857146,
-   "trend": true,
-   "start": 1796193900,
-   "nachricht": 1796191200,
-   "ende": 1796241600,
-   "status": "gekauft",
-   "gemeldet": true,
-   "limit": 71.25214285714286,
-   "abstand": 3.274285714285717,
-   "cl_buy": "p4soll20261202buy",
-   "menge": 1.036707536,
-   "risiko": 3.3944766768669616,
-   "limit_order": 71.252142857
-  },
   "1796256000": {
    "tag": 1796256000,
    "eroeffnung": 70.56,
@@ -148,6 +129,19 @@
    "ende": 1797105600,
    "status": "kein_trade",
    "gemeldet": true
+  },
+  "1797120000": {
+   "tag": 1797120000,
+   "eroeffnung": 57.11,
+   "gestern_schluss": 57.11,
+   "sma": 65.5125,
+   "atr": 5.064285714285715,
+   "trend": false,
+   "start": 1797144300,
+   "nachricht": 1797141600,
+   "ende": 1797192000,
+   "status": "kein_trade",
+   "gemeldet": false
   }
  },
  "trades": {
@@ -171,7 +165,7 @@
    "ts_zu": 1796277052
   }
  },
- "letzte_5m": 1797119100,
+ "letzte_5m": 1797119700,
  "hoch": 100001.43,
  "halt": false,
  "broker": {
@@ -185,6 +179,6 @@
   }
  },
  "konto": 99996.26,
- "letzter_lauf": 1797119447,
+ "letzter_lauf": 1797120085,
  "bericht_woche": "2026-W49"
 }
