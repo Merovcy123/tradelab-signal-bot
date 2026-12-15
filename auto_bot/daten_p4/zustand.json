@@ -695,14 +695,14 @@
   }
  ],
  "letzte_5m": {
-  "ADAUSDT": 1797335700,
-  "BTCUSDT": 1797335700,
-  "ETHUSDT": 1797335700,
-  "SOLUSDT": 1797335700
+  "ADAUSDT": 1797336300,
+  "BTCUSDT": 1797336300,
+  "ETHUSDT": 1797336300,
+  "SOLUSDT": 1797336300
  },
  "nr": 13,
  "gemeldet_tag": 1797292800,
- "letzter_lauf": 1797336097,
+ "letzter_lauf": 1797336648,
  "fehler_in_folge": 0,
  "bericht_woche": "2026-W50"
 }
