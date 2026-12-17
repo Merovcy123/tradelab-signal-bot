@@ -141,15 +141,15 @@
    "nachricht": 1797487200,
    "ende": 1797537600,
    "status": "kein_trade",
-   "gemeldet": false
+   "gemeldet": true
   }
  },
  "trades": {},
- "letzte_5m": 1797486300,
+ "letzte_5m": 1797486900,
  "hoch": 100001.43,
  "halt": false,
  "broker": {},
  "konto": 99996.26,
- "letzter_lauf": 1797486645,
+ "letzter_lauf": 1797487279,
  "bericht_woche": "2026-W50"
 }
