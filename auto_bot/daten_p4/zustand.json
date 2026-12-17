@@ -393,7 +393,7 @@
    "abstand": 94.16971428571429,
    "start": 1797489900,
    "ende": 1797537600,
-   "status": "wartet"
+   "status": "verpasst"
   },
   "ADA Short|1797465600": {
    "s": "ADA Short",
@@ -711,14 +711,14 @@
   }
  ],
  "letzte_5m": {
-  "ADAUSDT": 1797471300,
-  "BTCUSDT": 1797471300,
-  "ETHUSDT": 1797471300,
-  "SOLUSDT": 1797471300
+  "ADAUSDT": 1797471900,
+  "BTCUSDT": 1797471900,
+  "ETHUSDT": 1797471900,
+  "SOLUSDT": 1797471900
  },
  "nr": 14,
  "gemeldet_tag": 1797379200,
- "letzter_lauf": 1797471648,
+ "letzter_lauf": 1797472239,
  "fehler_in_folge": 0,
  "bericht_woche": "2026-W50"
 }
