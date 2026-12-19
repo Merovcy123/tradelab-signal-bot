@@ -1,5 +1,5 @@
 {
- "konto": 116.13721775417564,
+ "konto": 112.60291680718794,
  "hoch": 122.06536801516302,
  "halt": false,
  "plaene": {
@@ -733,18 +733,23 @@
    "risiko": 3.3825616383985744,
    "risiko_sim": 3.484116532625269,
    "menge": 0.03677222750577725,
-   "status": "offen"
+   "status": "zu",
+   "ausstieg": 1564.1619285714287,
+   "grund": "Stop",
+   "r": -1.0144037703367563,
+   "gewinn": -3.4312832793879897,
+   "ts_zu": 1797640500
   }
  ],
  "letzte_5m": {
-  "ADAUSDT": 1797639900,
-  "BTCUSDT": 1797639900,
-  "ETHUSDT": 1797639900,
-  "SOLUSDT": 1797639900
+  "ADAUSDT": 1797640500,
+  "BTCUSDT": 1797640500,
+  "ETHUSDT": 1797640500,
+  "SOLUSDT": 1797640500
  },
  "nr": 15,
  "gemeldet_tag": 1797552000,
- "letzter_lauf": 1797640263,
+ "letzter_lauf": 1797640872,
  "fehler_in_folge": 0,
  "bericht_woche": "2026-W50"
 }
