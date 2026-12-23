@@ -140,7 +140,7 @@
    "start": 1798008300,
    "nachricht": 1798005600,
    "ende": 1798056000,
-   "status": "wartet",
+   "status": "verpasst",
    "gemeldet": false,
    "limit": 59.38121428571428,
    "abstand": 2.7434285714285718
@@ -167,7 +167,7 @@
    "ts_zu": 1796277052
   }
  },
- "letzte_5m": 1797986700,
+ "letzte_5m": 1797987300,
  "hoch": 100001.43,
  "halt": false,
  "broker": {
@@ -181,6 +181,6 @@
   }
  },
  "konto": 99996.26,
- "letzter_lauf": 1797987050,
+ "letzter_lauf": 1797987694,
  "bericht_woche": "2026-W51"
 }
