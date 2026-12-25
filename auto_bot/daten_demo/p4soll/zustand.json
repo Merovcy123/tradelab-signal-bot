@@ -148,7 +148,7 @@
    "start": 1798181100,
    "nachricht": 1798178400,
    "ende": 1798228800,
-   "status": "order",
+   "status": "gekauft",
    "gemeldet": true,
    "limit": 60.25828571428571,
    "abstand": 2.564571428571429,
@@ -177,9 +177,23 @@
    "gewinn": -3.4940300523644012,
    "r": -1.0295339560133925,
    "ts_zu": 1796277052
+  },
+  "1798156800": {
+   "status": "offen",
+   "ts": 1798184693,
+   "einstieg": 60.258285714,
+   "menge": 1.278563419,
+   "menge_brutto": 1.278819183,
+   "stop": 57.693714285,
+   "ziel": 65.387428571,
+   "risiko": 3.2789672139840005,
+   "gebuehr_kauf_usdt": 0.015411890341151611,
+   "kauf_id": "b6dd185d-e9c6-43fb-afb0-730f88d36e87",
+   "algo_cl": "p4soll20261225oco",
+   "algo_id": "55987149-909a-4ab4-98a4-16b3e23e0718"
   }
  },
- "letzte_5m": 1798184100,
+ "letzte_5m": 1798184700,
  "hoch": 100001.43,
  "halt": false,
  "broker": {
@@ -189,10 +203,16 @@
     "menge": 1.035152474,
     "seit": 1796221255,
     "geprueft": 1796276452
+   },
+   "p4soll20261225oco": {
+    "ziel": 65.387428571,
+    "menge": 1.276900954,
+    "seit": 1798185057,
+    "geprueft": 1798185059
    }
   }
  },
- "konto": 99996.26,
- "letzter_lauf": 1798184450,
+ "konto": 100000.47,
+ "letzter_lauf": 1798185056,
  "bericht_woche": "2026-W51"
 }
