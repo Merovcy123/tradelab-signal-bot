@@ -148,10 +148,14 @@
    "start": 1798181100,
    "nachricht": 1798178400,
    "ende": 1798228800,
-   "status": "wartet",
+   "status": "order",
    "gemeldet": true,
    "limit": 60.25828571428571,
-   "abstand": 2.564571428571429
+   "abstand": 2.564571428571429,
+   "cl_buy": "p4soll20261225buy",
+   "menge": 1.278819183,
+   "risiko": 3.279623140016935,
+   "limit_order": 60.258285714
   }
  },
  "trades": {
@@ -175,7 +179,7 @@
    "ts_zu": 1796277052
   }
  },
- "letzte_5m": 1798180500,
+ "letzte_5m": 1798181100,
  "hoch": 100001.43,
  "halt": false,
  "broker": {
@@ -189,6 +193,6 @@
   }
  },
  "konto": 99996.26,
- "letzter_lauf": 1798180849,
+ "letzter_lauf": 1798181450,
  "bericht_woche": "2026-W51"
 }
