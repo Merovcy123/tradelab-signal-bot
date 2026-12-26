@@ -155,7 +155,7 @@
    "nachricht": 1798264800,
    "ende": 1798315200,
    "status": "verpasst",
-   "gemeldet": false,
+   "gemeldet": true,
    "limit": 60.42328571428571,
    "abstand": 2.524571428571429
   }
@@ -195,7 +195,7 @@
    "algo_id": "55987149-909a-4ab4-98a4-16b3e23e0718"
   }
  },
- "letzte_5m": 1798263900,
+ "letzte_5m": 1798264500,
  "hoch": 100001.43,
  "halt": false,
  "broker": {
@@ -210,11 +210,11 @@
     "ziel": 65.387428571,
     "menge": 1.276900954,
     "seit": 1798185057,
-    "geprueft": 1798264253
+    "geprueft": 1798264886
    }
   }
  },
- "konto": 99995.72,
- "letzter_lauf": 1798264251,
+ "konto": 99995.7,
+ "letzter_lauf": 1798264884,
  "bericht_woche": "2026-W51"
 }
