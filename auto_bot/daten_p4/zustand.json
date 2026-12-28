@@ -421,7 +421,7 @@
    "abstand": 2.5782857142857147,
    "start": 1798440300,
    "ende": 1798488000,
-   "status": "wartet"
+   "status": "verpasst"
   }
  },
  "trades": [
@@ -616,14 +616,14 @@
   }
  ],
  "letzte_5m": {
-  "ADAUSDT": 1798439700,
-  "BTCUSDT": 1798439700,
-  "ETHUSDT": 1798439700,
-  "SOLUSDT": 1798439700
+  "ADAUSDT": 1798440300,
+  "BTCUSDT": 1798440300,
+  "ETHUSDT": 1798440300,
+  "SOLUSDT": 1798440300
  },
  "nr": 15,
  "gemeldet_tag": 1798416000,
- "letzter_lauf": 1798440043,
+ "letzter_lauf": 1798440644,
  "fehler_in_folge": 0,
  "bericht_woche": "2026-W52"
 }
