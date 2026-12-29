@@ -407,7 +407,7 @@
    "abstand": 0.006782857142857145,
    "start": 1798526700,
    "ende": 1798574400,
-   "status": "wartet"
+   "status": "verfallen"
   },
   "SOL Long|1798502400": {
    "s": "SOL Long",
@@ -632,14 +632,14 @@
   }
  ],
  "letzte_5m": {
-  "ADAUSDT": 1798574100,
-  "BTCUSDT": 1798574100,
-  "ETHUSDT": 1798574100,
-  "SOLUSDT": 1798574100
+  "ADAUSDT": 1798574700,
+  "BTCUSDT": 1798574700,
+  "ETHUSDT": 1798574700,
+  "SOLUSDT": 1798574700
  },
  "nr": 16,
  "gemeldet_tag": 1798502400,
- "letzter_lauf": 1798574476,
+ "letzter_lauf": 1798575044,
  "fehler_in_folge": 0,
  "bericht_woche": "2026-W52"
 }
