@@ -1,18 +1,5 @@
 {
  "plaene": {
-  "1797638400": {
-   "tag": 1797638400,
-   "eroeffnung": 57.73,
-   "gestern_schluss": 57.73,
-   "sma": 61.05650000000001,
-   "atr": 3.63,
-   "trend": false,
-   "start": 1797662700,
-   "nachricht": 1797660000,
-   "ende": 1797710400,
-   "status": "kein_trade",
-   "gemeldet": true
-  },
   "1797724800": {
    "tag": 1797724800,
    "eroeffnung": 60.29,
@@ -172,6 +159,21 @@
    "menge": 1.324656896,
    "risiko": 3.301044986800658,
    "limit_order": 59.1855
+  },
+  "1798588800": {
+   "tag": 1798588800,
+   "eroeffnung": 59.36,
+   "gestern_schluss": 59.35,
+   "sma": 58.402,
+   "atr": 3.0964285714285715,
+   "trend": true,
+   "start": 1798613100,
+   "nachricht": 1798610400,
+   "ende": 1798660800,
+   "status": "wartet",
+   "gemeldet": false,
+   "limit": 58.43107142857143,
+   "abstand": 2.4771428571428573
   }
  },
  "trades": {
@@ -229,7 +231,7 @@
    "algo_id": "4162f22a-e251-46e9-9b32-c8ce8e98087e"
   }
  },
- "letzte_5m": 1798587900,
+ "letzte_5m": 1798588500,
  "hoch": 100001.43,
  "halt": false,
  "broker": {
@@ -250,11 +252,11 @@
     "ziel": 64.1695,
     "menge": 1.32266991,
     "seit": 1798541472,
-    "geprueft": 1798588250
+    "geprueft": 1798588892
    }
   }
  },
  "konto": 99996.69,
- "letzter_lauf": 1798588249,
+ "letzter_lauf": 1798588889,
  "bericht_woche": "2026-W52"
 }
