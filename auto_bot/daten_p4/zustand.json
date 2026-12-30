@@ -407,7 +407,7 @@
    "abstand": 0.006662857142857144,
    "start": 1798613100,
    "ende": 1798660800,
-   "status": "wartet"
+   "status": "gekauft"
   },
   "SOL Long|1798588800": {
    "s": "SOL Long",
@@ -629,17 +629,33 @@
    "risiko_sim": 3.378087504215638,
    "menge": 1.3555728347574787,
    "status": "offen"
+  },
+  {
+   "nr": 17,
+   "s": "ADA Short",
+   "sym": "ADAUSDT",
+   "seite": -1,
+   "ts": 1798621200,
+   "ab": 1798621500,
+   "einstieg": 0.12529857142857143,
+   "stop": 0.13196142857142856,
+   "ziel": 0.11197285714285714,
+   "abstand": 0.006662857142857144,
+   "risiko": 3.301044986800658,
+   "risiko_sim": 3.378087504215638,
+   "menge": 495.43985650953266,
+   "status": "offen"
   }
  ],
  "letzte_5m": {
-  "ADAUSDT": 1798620900,
-  "BTCUSDT": 1798620900,
-  "ETHUSDT": 1798620900,
-  "SOLUSDT": 1798620900
+  "ADAUSDT": 1798621500,
+  "BTCUSDT": 1798621500,
+  "ETHUSDT": 1798621500,
+  "SOLUSDT": 1798621500
  },
- "nr": 16,
+ "nr": 17,
  "gemeldet_tag": 1798588800,
- "letzter_lauf": 1798621279,
+ "letzter_lauf": 1798621846,
  "fehler_in_folge": 0,
  "bericht_woche": "2026-W52"
 }
