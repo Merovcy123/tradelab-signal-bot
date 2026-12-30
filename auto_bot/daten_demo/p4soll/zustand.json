@@ -173,7 +173,11 @@
    "status": "wartet",
    "gemeldet": true,
    "limit": 58.43107142857143,
-   "abstand": 2.4771428571428573
+   "abstand": 2.4771428571428573,
+   "cl_buy": "p4soll20261230buy",
+   "menge": 1.332601782,
+   "risiko": 3.301044986800658,
+   "limit_order": 58.431071429
   }
  },
  "trades": {
@@ -231,7 +235,7 @@
    "algo_id": "4162f22a-e251-46e9-9b32-c8ce8e98087e"
   }
  },
- "letzte_5m": 1798612500,
+ "letzte_5m": 1798613100,
  "hoch": 100001.43,
  "halt": false,
  "broker": {
@@ -256,7 +260,7 @@
    }
   }
  },
- "konto": 99997.57,
+ "konto": 99997.68,
  "letzter_lauf": 1798612852,
  "bericht_woche": "2026-W52"
 }
