@@ -227,7 +227,7 @@
    "ts_zu": 1798401679
   },
   "1798502400": {
-   "status": "offen",
+   "status": "zu",
    "ts": 1798541210,
    "einstieg": 59.1855,
    "menge": 1.324391964,
@@ -238,10 +238,16 @@
    "gebuehr_kauf_usdt": 0.0156800961436416,
    "kauf_id": "5739184f-b15a-4e76-8ef6-ce1920574189",
    "algo_cl": "p4soll20261229oco",
-   "algo_id": "4162f22a-e251-46e9-9b32-c8ce8e98087e"
+   "algo_id": "4162f22a-e251-46e9-9b32-c8ce8e98087e",
+   "cl_48h": "p4soll20261229z48",
+   "grund": "48h",
+   "ausstieg": 59.37,
+   "gewinn": 0.18908904597300824,
+   "r": 0.057293030632708825,
+   "ts_zu": 1798747283
   }
  },
- "letzte_5m": 1798746300,
+ "letzte_5m": 1798746900,
  "hoch": 100001.43,
  "halt": false,
  "broker": {
@@ -262,11 +268,11 @@
     "ziel": 64.1695,
     "menge": 1.32266991,
     "seit": 1798541472,
-    "geprueft": 1798699254
+    "geprueft": 1798747281
    }
   }
  },
  "konto": 99996.81,
- "letzter_lauf": 1798699253,
+ "letzter_lauf": 1798747280,
  "bericht_woche": "2026-W52"
 }

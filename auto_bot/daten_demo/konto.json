@@ -1,8 +1,8 @@
 {
  "start": 100.0,
- "konto": 110.03483289335527,
+ "konto": 110.22392193932828,
  "hoch": 118.50741137925743,
  "halt": false,
- "fehler_in_folge": 79,
+ "fehler_in_folge": 0,
  "bericht_woche": "2026-W52"
 }
