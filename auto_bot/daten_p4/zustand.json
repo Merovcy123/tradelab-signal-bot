@@ -379,7 +379,7 @@
    "abstand": 61.82914285714286,
    "start": 1798785900,
    "ende": 1798833600,
-   "status": "wartet"
+   "status": "verfallen"
   },
   "ETH Short|1798761600": {
    "s": "ETH Short",
@@ -421,7 +421,7 @@
    "abstand": 2.3960000000000004,
    "start": 1798785900,
    "ende": 1798833600,
-   "status": "wartet"
+   "status": "verfallen"
   }
  },
  "trades": [
@@ -669,14 +669,14 @@
   }
  ],
  "letzte_5m": {
-  "ADAUSDT": 1798833300,
-  "BTCUSDT": 1798833300,
-  "ETHUSDT": 1798833300,
-  "SOLUSDT": 1798833300
+  "ADAUSDT": 1798833900,
+  "BTCUSDT": 1798833900,
+  "ETHUSDT": 1798833900,
+  "SOLUSDT": 1798833900
  },
  "nr": 19,
  "gemeldet_tag": 1798761600,
- "letzter_lauf": 1798833672,
+ "letzter_lauf": 1798834261,
  "fehler_in_folge": 0,
  "bericht_woche": "2026-W52"
 }
