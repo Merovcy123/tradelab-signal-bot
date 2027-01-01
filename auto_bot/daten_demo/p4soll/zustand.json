@@ -1,18 +1,5 @@
 {
  "plaene": {
-  "1797811200": {
-   "tag": 1797811200,
-   "eroeffnung": 59.49,
-   "gestern_schluss": 59.5,
-   "sma": 59.8485,
-   "atr": 3.242142857142857,
-   "trend": false,
-   "start": 1797835500,
-   "nachricht": 1797832800,
-   "ende": 1797883200,
-   "status": "kein_trade",
-   "gemeldet": true
-  },
   "1797897600": {
    "tag": 1797897600,
    "eroeffnung": 58.03,
@@ -184,6 +171,21 @@
    "menge": 1.357656575,
    "risiko": 3.301044986800658,
    "limit_order": 59.498214286
+  },
+  "1798761600": {
+   "tag": 1798761600,
+   "eroeffnung": 59.82,
+   "gestern_schluss": 59.81,
+   "sma": 58.6465,
+   "atr": 2.9950000000000006,
+   "trend": true,
+   "start": 1798785900,
+   "nachricht": 1798783200,
+   "ende": 1798833600,
+   "status": "wartet",
+   "gemeldet": false,
+   "limit": 58.9215,
+   "abstand": 2.3960000000000004
   }
  },
  "trades": {
@@ -247,7 +249,7 @@
    "ts_zu": 1798747283
   }
  },
- "letzte_5m": 1798760700,
+ "letzte_5m": 1798761300,
  "hoch": 100001.43,
  "halt": false,
  "broker": {
@@ -273,6 +275,6 @@
   }
  },
  "konto": 99996.64,
- "letzter_lauf": 1798761131,
+ "letzter_lauf": 1798761684,
  "bericht_woche": "2026-W52"
 }
