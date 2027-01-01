@@ -140,18 +140,22 @@
    "start": 1798785900,
    "nachricht": 1798783200,
    "ende": 1798833600,
-   "status": "wartet",
+   "status": "order",
    "gemeldet": true,
    "limit": 1576.4340714285713,
-   "abstand": 61.82914285714286
+   "abstand": 61.82914285714286,
+   "cl_buy": "p4ethl20270101buy",
+   "menge": 0.053481538,
+   "risiko": 3.306717658179848,
+   "limit_order": 1576.434071429
   }
  },
  "trades": {},
- "letzte_5m": 1798785300,
+ "letzte_5m": 1798785900,
  "hoch": 100001.43,
  "halt": false,
  "broker": {},
  "konto": 99996.64,
- "letzter_lauf": 1798785645,
+ "letzter_lauf": 1798786246,
  "bericht_woche": "2026-W52"
 }
